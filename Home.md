@@ -26,8 +26,24 @@ Todo el "servicio" esta alojado en [Vercel](https://vercel.com), especificamente
 ## 🥇 Créditos
 Este proyecto esta inspirado en la idea de [anuraghazra](https://github.com/anuraghazra):
 
-* [![github-readme-stats](https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=github-readme-stats&theme=buefy)](https://github.com/anuraghazra/github-readme-stats#wakatime-week-stats)
+[![github-readme-stats](https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=github-readme-stats&theme=buefy)](https://github.com/anuraghazra/github-readme-stats#wakatime-week-stats)
 
-Mi proyecto tiene algunas modificaciones.
+Por lo que si les gusta este proyecto, apoyen al original también.
+
+### ➖ Diferencias
+
+Mi proyecto tiene modificaciones con respecto al original:
+
+* No tiene todas las API (falta la del Wakatime)
+* La API para "fijar" repositorios incluia cualquier repo, la separé en 2 (por usuario y por organización).
+* La API de los Stats de Usuarios originalmente tiene un "ranking", la mia tiene en su lugar la cantidad de años desde la creación del usuario y la barra de progreso refleja la comparación contra la creación de Github :octocat: 
+* La API de los lenguajes originalmente solo toma los 5 mas usados, la mia tiene en cuenta todos. Además aprovecha todo el ancho para encolumnar
+* Todas las API se puede modificar el ancho, y por consiguiente se trata de ajustar (centrar) la información para aprovechar lo mejor posible el espacio.
+
+### ❓ Por qué no extender el Fork ?
+
+> O mandar un PR para colaborar ?
+
+Porque el código original me parecia muy poco extensible, era díficil tocar algo sin desarmar otra cosa. Al reorganizar el código, las API también las reorganize, y eso hizo que aparezcan nuevas oportunidades como extender sobre Organizaciones, u otros datos como packages de NPM.
 
 

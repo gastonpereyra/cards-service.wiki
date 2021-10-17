@@ -13,6 +13,18 @@
 
 ### 📈 Stats
 
+Muestra los stats de un Usuario en cuenta a:
+
+* Commits
+* Pull requests (PR)
+* Issues
+* Stars
+* Contributions
+
+Tambien se muestra cuanto tiempo estuvo el usuario activo (en años). Y en conjunto a esto una barra de progreso. Cuando esta al 100% significa que el usuario se creo el primer día que se pusó online Github.
+
+> Osea la Barra Progreso marca cuanto el usuario estuvo presente la vida de Github.
+
 #### 🔗 URL
 * `/api/user/{username}`
 
@@ -38,15 +50,24 @@
 
 * `hideTitle` : _true | false_
   * Por default `false`
+  * Indica si se debe mostrar o no el Titulo de la Imagen
 * `hideBorders`: _true | false_
   * Por default `false`
+  * Inidica si se debe mostrar o no los bordes
 * `hideYear`: _true | false_
-* `hide` : _string_ 
-  * el nombre de los datos a ocultar separado por comas.
+  * Por default `false`
+  * Indica si debe o no mostrar los años activo y la barra de progreso
+* `hide` : _stars | commits | issues | prs | contributions_ 
+  * Por default `[]`
+  * Inidca los nombres de los datos a ocultar separado por comas.
   * Ejemplo `hide=prs,commits`
 
 * `showIcons`: _true | false_
+  * Por default `true`
+  * Indica si se debe o no mostrar los iconos de los stats
 * `includeAlCommits`: _true | false_
+  * Por default `true`
+  * Indica si se muestran todos los commits o solo los del año actual
 
 > 🖌️ **Colores**
 
@@ -56,7 +77,7 @@
 * `textColor` : _string_
 * `backgroundColor` : _string_
 
-Todos los Colores son en HEX. En caso de no pasar uno se usará el del `theme` elegido, y sino el default que es `dark`.
+➕ [Para más INFO](https://github.com/gastonpereyra/cards-service/wiki/API---Base#-colores)
 
 </details>
 
@@ -69,6 +90,12 @@ Todos los Colores son en HEX. En caso de no pasar uno se usará el del `theme` e
 --- 
 
 ### 🔝 Ranking de Lenguajes
+
+Se muestra una imagen con todos los lenguajes usados y en que porcentaje.
+
+> ❗ Solo muestra los lengaujes de los repos propios, no tiene en cuenta el fork
+
+Se muestran ordenado de mayor a menor. Los colores de cada lenguaje son los provistos por Github
 
 #### 🔗 URL
 * `/api/user/{username}/languages`
@@ -94,7 +121,19 @@ Todos los Colores son en HEX. En caso de no pasar uno se usará el del `theme` e
 > ✂️ **Datos a Mostrar**
 
 * `hideTitle` : _true | false_
+  * Por default `false`
+  * Indica si se debe mostrar o no el Titulo de la Imagen
 * `hideBorders`: _true | false_
+  * Por default `false`
+  * Indica si se debe mostrar o no el Titulo de la Imagen
+* `hide` : _string_ 
+  * Por default `[]`
+  * Inidca los nombres de los lenguajes a ocultar separado por comas.
+  * Ejemplo `hide=java,css`
+
+* `isCompact`: _true | false_
+  * Por default `false`
+  * Indica si se muestra una versión compacta. La diferencia es que en la imagen habitual cada lenguaje se muestra por separado, y en la versión compacta se muestra en una barra de progreso conjunta
 
 > 🖌️ **Colores**
 
@@ -103,6 +142,8 @@ Todos los Colores son en HEX. En caso de no pasar uno se usará el del `theme` e
 * `titleColor` : _string_
 * `textColor` : _string_
 * `backgroundColor` : _string_
+
+➕ [Para más INFO](https://github.com/gastonpereyra/cards-service/wiki/API---Base#-colores)
 
 </details>
 
@@ -155,6 +196,7 @@ Con esta imagen se pueden poner todos los que uno quiera.
   * Por default `false`
 * `showOwner`: _true | false_
   * Por default `true`
+  * Indica si se debe mostrar o no el Dueño del Repositorio
 
 > 🖌️ **Colores**
 
@@ -163,6 +205,8 @@ Con esta imagen se pueden poner todos los que uno quiera.
 * `titleColor` : _string_
 * `textColor` : _string_
 * `backgroundColor` : _string_
+
+➕ [Para más INFO](https://github.com/gastonpereyra/cards-service/wiki/API---Base#-colores)
 
 </details>
 

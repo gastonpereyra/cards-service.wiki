@@ -55,7 +55,7 @@ Este campo son valores pre-setteados, existen solo 3 y todos intentan emular tem
 * `textColor`: `#ffffff`
 * `backgroundColor`: `#bd2c00`
 
-#### :basecamp: Defaults
+#### 📄 Defaults
 
 * En caso de no pasar ningún tema, entra por el default, que es el `dark`.
 * En caso de no pasar algún color especifico se usara el correspondiente del tema.

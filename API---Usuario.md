@@ -27,21 +27,26 @@
 > 📏 **Tamaños**
 
 * `width` : _number_ 
-  * Por default `450`
+  * Por default `460`
   * Ancho total de la Imagen
 
 * `lineHeigth`: _number_ 
-  * Por default `20`
+  * Por default `25`
   * Alto de cada linea de stat
 
 > ✂️ **Datos a Mostrar**
 
 * `hideTitle` : _true | false_
+  * Por default `false`
 * `hideBorders`: _true | false_
+  * Por default `false`
 * `hideYear`: _true | false_
 * `hide` : _string_ 
   * el nombre de los datos a ocultar separado por comas.
   * Ejemplo `hide=prs,commits`
+
+* `showIcons`: _true | false_
+* `includeAlCommits`: _true | false_
 
 > 🖌️ **Colores**
 
@@ -115,6 +120,10 @@ Todos los Colores son en HEX. En caso de no pasar uno se usará el del `theme` e
 
 ### 📍 Repositorios
 
+Esta imagen intenta simular los "pins", donde se muestran algunos datos de los repositorios. Originalmente estos "pins" se pueden poner hasta 6.
+
+Con esta imagen se pueden poner todos los que uno quiera.
+
 #### 🔗 URL
 * `/api/user/{username}/repository/{repositoryName}`
 
@@ -141,7 +150,11 @@ Todos los Colores son en HEX. En caso de no pasar uno se usará el del `theme` e
 > ✂️ **Datos a Mostrar**
 
 * `hideTitle` : _true | false_
+  * Por default `false`
 * `hideBorders`: _true | false_
+  * Por default `false`
+* `showOwner`: _true | false_
+  * Por default `true`
 
 > 🖌️ **Colores**
 

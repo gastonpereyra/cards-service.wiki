@@ -5,13 +5,17 @@
 
 ---
 
-✔️ Estas APIs estan centradas en la info para Organizaciones de Github :octocat: 
+✔️ Estas APIs estan centradas en la info para **Organizaciones de Github** :octocat: 
 
 ⚠️ NO funcionan con Usuarios o equipos.
 
 ---
 
 ### 📍 Repositorios
+
+Esta imagen intenta simular los "pins", donde se muestran algunos datos de los repositorios. Originalmente estos "pins" se pueden poner hasta 6.
+
+Con esta imagen se pueden poner todos los que uno quiera.
 
 #### 🔗 URL
 * `/api/organization/{username}/repository/{repositoryName}`
@@ -29,17 +33,21 @@
 > 📏 **Tamaños**
 
 * `width` : _number_ 
-  * Por default `420`
+  * Por default `400`
   * Ancho total de la Imagen
 
 * `lineHeigth`: _number_ 
-  * Por default `25`
-  * Alto de cada linea de stat
+  * Por default `10`
+  * Alto de cada linea de la descripción
 
 > ✂️ **Datos a Mostrar**
 
 * `hideTitle` : _true | false_
+  * Por default `false`
 * `hideBorders`: _true | false_
+  * Por default `false`
+* `showOwner`: _true | false_
+  * Por default `true`
 
 > 🖌️ **Colores**
 

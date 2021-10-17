@@ -57,6 +57,8 @@ Con esta imagen se pueden poner todos los que uno quiera.
 * `textColor` : _string_
 * `backgroundColor` : _string_
 
+➕ [Para más INFO](https://github.com/gastonpereyra/cards-service/wiki/API---Base#-colores)
+
 </details>
 
 #### ⏺️ Ejemplo
